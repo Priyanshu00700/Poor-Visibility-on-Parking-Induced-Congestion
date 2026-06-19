@@ -1,0 +1,169 @@
+Junction,Lat,Lon,Total_Violations,Threat_Rating,Threat_Level,Enforcement_Priority,CIS_Score,CIS_Rank,High_Impact_Ratio,Hour_Spread,Peak_Hours,Composite_Score
+BTP082 - KR Market Junction,12.9612554,77.5777045,11538,5,Extreme,P1 - Immediate,5.247,50,0.859,24,"04h, 05h, 19h",5.0
+BTP057 - Anand Rao Junction,12.9791741,77.5749722,3935,5,Extreme,P1 - Immediate,5.761,37,0.78,18,"03h, 04h, 21h",5.0
+"BTP083 - AS Char Street, Mysore Road",12.9646371,77.5748174,2778,5,Extreme,P1 - Immediate,7.371,13,0.71,18,"02h, 19h, 21h",5.0
+BTP104 - Medical College Circle,12.95908,77.5764494,1508,5,Extreme,P1 - Immediate,6.181,26,0.952,18,"06h, 07h, 08h",5.0
+"BTP182 - 19th Main Junction, Rajajinagar",13.0002019,77.55056,1390,5,Extreme,P1 - Immediate,4.431,92,0.796,15,"00h, 02h, 03h",4.8
+BTP008 - Navarang Theatre,12.9982551,77.5529857,1190,5,Extreme,P1 - Immediate,3.73,131,0.927,15,"01h, 02h, 04h",4.8
+"BTP011 - RR Kalyana Mantapa, Dr. Rajkumar Road",12.9936517,77.5526256,1208,5,Extreme,P1 - Immediate,7.392,11,0.868,16,"19h, 21h, 22h",4.8
+"BTP016 - 5th Main Road, RPC Layout",12.9651077,77.5382332,2474,5,Extreme,P1 - Immediate,3.964,117,0.826,16,"04h, 06h, 21h",4.8
+BTP205 - Modi Hospital Junction,12.9978696,77.5438903,1045,5,Extreme,P1 - Immediate,4.447,89,0.742,15,"03h, 04h, 23h",4.8
+BTP032 - Windsor Circle,12.9940425,77.5891127,2749,5,Extreme,P1 - Immediate,3.403,146,0.711,15,"21h, 22h, 23h",4.8
+BTP023 - Mahalaxmi Layout Entrance,13.0108842,77.5504352,1807,5,Extreme,P1 - Immediate,4.417,94,0.776,16,"02h, 04h, 05h",4.8
+BTP074 - Leprosy Hospital Junction,12.97561622423919,77.56156141,1047,5,Extreme,P1 - Immediate,4.334,99,0.758,17,"02h, 05h, 22h",4.8
+BTP043 - Upparpet Junction,12.9705743,77.5760169,1786,5,Extreme,P1 - Immediate,5.036,54,0.746,17,"00h, 02h, 03h",4.8
+"BTP026 - 1st Block Junction, Rajajinagar",13.0039903,77.5500667,1086,5,Extreme,P1 - Immediate,4.921,56,0.767,15,"00h, 02h, 03h",4.8
+BTP027 - Modi Bridge Junction,12.9994274,77.5496108,4584,5,Extreme,P1 - Immediate,3.517,140,0.674,18,"01h, 03h, 04h",4.7
+BTP051 - Safina Plaza Junction,12.9816772,77.6081248,15449,5,Extreme,P1 - Immediate,4.415,95,0.629,19,"02h, 04h, 05h",4.7
+"BTP001 - 10th Cross, Dr. Rajkumar Road",13.0042963,77.553442,2812,5,Extreme,P1 - Immediate,4.837,65,0.648,18,"00h, 04h, 23h",4.7
+BTP045 - Danvanthri Road Junction,12.9762399,77.5747242,3181,5,Extreme,P1 - Immediate,4.994,55,0.698,19,"04h, 05h, 06h",4.7
+BTP211 - Central Street Junction,12.9848173,77.6018712,5388,5,Extreme,P1 - Immediate,5.329,48,0.648,20,"04h, 05h, 06h",4.7
+"BTP022 - Marenahalli Junction, Vijayanagar",12.9689581,77.5361397,1157,5,Extreme,P1 - Immediate,3.248,150,0.553,14,"04h, 05h, 23h",4.5
+BTP108 - Tagore Park Junction,12.9440828,77.5710829,1801,5,Extreme,P1 - Immediate,3.762,128,0.659,15,"00h, 05h, 06h",4.5
+BTP020 - Hosahalli Metro Station,12.9743984,77.5455084,4101,5,Extreme,P1 - Immediate,2.777,161,0.55,17,"03h, 22h, 23h",4.5
+BTP069 - MC Circle,12.9743402,77.5467146,1075,5,Extreme,P1 - Immediate,3.61,139,0.631,17,"04h, 21h, 23h",4.5
+"BTP095 - Satellite Bus Stand, Mysore Road",12.9539505,77.542853,775,5,Extreme,P1 - Immediate,5.335,47,0.911,20,"04h, 05h, 20h",4.5
+"BTP080 - NR Road, SP Road Junction",12.9650897,77.5840805,3681,5,Extreme,P1 - Immediate,4.272,104,0.647,17,"00h, 04h, 05h",4.5
+BTP038 - Mysore Bank Junction,12.9755693,77.5816368,2021,5,Extreme,P1 - Immediate,4.895,57,0.633,16,"03h, 04h, 23h",4.5
+BTP042 - Minsk Square Junction (CTO),12.9817507,77.5986818,2044,5,Extreme,P1 - Immediate,2.841,159,0.594,17,"03h, 22h, 23h",4.5
+BTP048 - Shanthala Junction,12.9775783,77.5700929,1593,4,Very High,P2 - Urgent,6.166,27,0.492,18,"00h, 20h, 21h",4.4
+BTP040 - Elite Junction,12.9765458,77.5774892,10718,4,Very High,P2 - Urgent,3.813,126,0.468,20,"03h, 04h, 05h",4.4
+"BTP170 - Dr. Bheem Rao Palace, Chord Road",12.9893918,77.550406,573,4,Very High,P2 - Urgent,7.982,6,0.927,15,"04h, 21h, 22h",4.3
+"BTP204 - ESI Hospital, Rajajinagar",12.9925481,77.5526716,638,4,Very High,P2 - Urgent,6.026,30,0.918,14,"21h, 22h, 23h",4.3
+"BTP206 - Shankara Mutt Circle, Vijayanagar",12.9988381,77.5409139,719,4,Very High,P2 - Urgent,4.508,85,0.889,14,"03h, 04h, 05h",4.3
+BTP208 - Havanur Circle,12.987792,77.5374777,812,4,Very High,P2 - Urgent,4.867,60,0.925,15,"04h, 05h, 07h",4.3
+BTP167 - JC Road Junction,12.9582456,77.5811844,372,4,Very High,P2 - Urgent,6.075,28,0.978,14,"02h, 20h, 21h",4.3
+BTP118 - Basappa Circle,12.9589839,77.577627,653,4,Very High,P2 - Urgent,4.86,62,0.778,15,"04h, 05h, 23h",4.3
+BTP018 - Dhobi Ghat Junction,12.9888886,77.5506208,382,4,Very High,P2 - Urgent,5.856,34,0.806,14,"05h, 06h, 20h",4.3
+BTP017 - Attiguppe Circle,12.9606088,77.5292548,422,4,Very High,P2 - Urgent,3.5,141,0.957,14,"05h, 06h, 23h",4.3
+BTP044 - Sagar Theatre Junction,12.9777667,77.5805453,10549,4,Very High,P2 - Urgent,4.299,101,0.494,16,"03h, 04h, 05h",4.2
+BTP096 - Gali Anjaneya Temple,12.9530311,77.5417853,972,4,Very High,P2 - Urgent,5.885,33,0.593,18,"07h, 19h, 20h",4.2
+BTP140 - Madiwala Check Post,12.9305223,77.6097529,368,4,Very High,P2 - Urgent,7.459,9,0.538,19,"06h, 07h, 20h",4.2
+BTP058 - Subbanna Junction,12.9785661,77.5784328,5189,4,Very High,P2 - Urgent,5.765,36,0.379,15,"02h, 19h, 20h",4.2
+BTP135 - UCO Bank Junction,12.9347204,77.6160604,1112,4,Very High,P2 - Urgent,3.923,120,0.226,21,"06h, 07h, 09h",4.1
+BTP061 - Bhashyam Circle,12.9857447,77.5519723,1030,4,Very High,P2 - Urgent,3.756,129,0.492,13,"03h, 22h, 23h",4.0
+"BTP210 - 50th cross, 12th Main , Rajajinagar",12.986109,77.5563884,455,4,Very High,P2 - Urgent,4.843,64,0.591,14,"06h, 22h, 23h",4.0
+"BTP186 - 9th Cross, 4th Main, Jayanagar",12.9393123,77.5840373,546,4,Very High,P2 - Urgent,3.356,147,0.604,16,"00h, 21h, 22h",4.0
+"BTP024 - NPS, Vijayanagar",12.9843821,77.549211,632,4,Very High,P2 - Urgent,4.646,74,0.658,15,"01h, 21h, 22h",4.0
+BTP028 - Vijayanagar Bus Stand Junction,12.9734919,77.5414968,754,4,Very High,P2 - Urgent,4.355,98,0.675,14,"03h, 04h, 05h",4.0
+BTP207 - 8th Main Road Basaveshwara Nagar,12.990014,77.5379654,213,4,Very High,P2 - Urgent,4.859,63,0.897,14,"05h, 06h, 21h",3.8
+BTP067 - Jai Muni Rao Circle,12.9783729,77.5435998,409,4,Very High,P2 - Urgent,3.875,124,0.575,13,"04h, 05h, 06h",3.8
+BTP119 - Minerva Circle,12.9548065,77.5817926,199,4,Very High,P2 - Urgent,4.497,86,0.769,14,"01h, 02h, 04h",3.8
+BTP098 - Nayandahalli Junction,12.9441983,77.5267017,206,4,Very High,P2 - Urgent,7.121,15,0.738,16,"00h, 05h, 19h",3.8
+BTP010 - Rajajinagar Entrance,12.982480322336588,77.56253488932595,957,4,Very High,P2 - Urgent,4.035,112,0.411,14,"04h, 05h, 06h",3.7
+BTP218 - Syndicate Bank Junction,12.9366383,77.5841483,351,4,Very High,P2 - Urgent,3.481,143,0.544,19,"00h, 01h, 06h",3.7
+"BTP197 - 9th Cross, 24th Main, JP Nagar",12.9122791,77.5854976,284,4,Very High,P2 - Urgent,4.863,61,0.658,18,"03h, 04h, 23h",3.7
+"BTP148 - 17th Main, Doopanahalli Bus Stop",12.9601393,77.6447864,745,4,Very High,P2 - Urgent,5.953,31,0.361,17,"03h, 04h, 09h",3.7
+"BTP226 - 33rd Cross, 11th Main, Jayanagar",12.9270012,77.5863077,492,4,Very High,P2 - Urgent,5.071,53,0.388,15,"02h, 03h, 22h",3.7
+"BTP062 - Basava Mantapa, Dr. Rajkumar Road",12.9799807,77.55458,425,4,Very High,P2 - Urgent,4.814,66,0.438,14,"05h, 06h, 21h",3.7
+BTP009 - Prakash Nagar Junction,12.99248,77.55447,262,4,Very High,P2 - Urgent,4.084,110,0.966,13,"06h, 21h, 22h",3.6
+"BTP033 - Sophia High School, Sankey Road",12.9912367,77.5888367,208,4,Very High,P2 - Urgent,3.733,130,0.962,13,"02h, 19h, 22h",3.6
+BTP063 - Siddalingaiah Circle,12.9714454,77.5977759,1060,4,Very High,P2 - Urgent,3.973,115,0.135,15,"04h, 05h, 06h",3.6
+BTP214 - 5th Main Chamrajpet  Junction,12.9762178,77.5307807,252,4,Very High,P2 - Urgent,5.433,44,0.825,12,"05h, 07h, 21h",3.6
+"BTP070 - Cholurpalya Junction, Magadi Road",12.9734171,77.5508844,2272,4,Very High,P2 - Urgent,2.502,167,0.139,16,"04h, 05h, 06h",3.6
+"BTP177 - Aurobindo Circle, ORR",12.9157469,77.5859572,186,4,Very High,P2 - Urgent,4.667,72,0.548,15,"06h, 07h, 21h",3.5
+BTP126 - Dairy Circle,12.9365967,77.60168,334,4,Very High,P2 - Urgent,6.754,17,0.575,14,"00h, 01h, 02h",3.5
+BTP215 - Vanivillas Junction,12.9465702,77.5661988,434,4,Very High,P2 - Urgent,4.062,111,0.389,13,"02h, 05h, 06h",3.5
+BTP136 - Hosur-Tavarkere Road Junction,12.9308769,77.6097797,360,4,Very High,P2 - Urgent,6.803,16,0.528,14,"07h, 20h, 21h",3.5
+BTP078 - NR Square Junction,12.967106,77.5847752,244,4,Very High,P2 - Urgent,4.574,79,0.611,14,"03h, 05h, 23h",3.5
+BTP091 - Sirsi Circle,12.9630317,77.5603267,263,4,Very High,P2 - Urgent,6.557,20,0.578,14,"00h, 02h, 21h",3.5
+BTP071 - Prasanna Junction,12.9758231,77.5552836,721,3,High,P3 - Scheduled,2.994,155,0.286,16,"00h, 05h, 06h",3.4
+BTP068 - Veeresh Theatre Junction,12.978124,77.5445781,504,3,High,P3 - Scheduled,3.105,153,0.308,14,"05h, 06h, 23h",3.4
+BTP076 - Hudson Circle,12.9680669,77.5887449,455,3,High,P3 - Scheduled,3.652,136,0.325,15,"01h, 05h, 23h",3.4
+"BTP123 - 10th Cross, Wilson Garden",12.9451156,77.5949368,535,3,High,P3 - Scheduled,3.712,132,0.338,17,"03h, 06h, 23h",3.4
+BTP054 - Shivananda Circle,12.9839811,77.5777214,751,3,High,P3 - Scheduled,4.521,83,0.293,16,"01h, 02h, 05h",3.4
+BTP137 - Madiwala Traffic PS Junction,12.9197349,77.6212281,596,3,High,P3 - Scheduled,4.59,77,0.174,21,"07h, 08h, 18h",3.3
+BTP075 - Police Corner,12.9672619,77.5864858,188,3,High,P3 - Scheduled,5.787,35,0.606,12,"02h, 03h, 05h",3.3
+BTP120 - Lalbagh Main Gate Junction,12.9545706,77.5854925,244,3,High,P3 - Scheduled,5.645,38,0.59,13,"04h, 05h, 22h",3.3
+"BTP117 - 9th Cross, Kanakapura Road",12.9099383,77.5731,307,3,High,P3 - Scheduled,4.555,81,0.645,13,"18h, 20h, 21h",3.3
+"BTP202 - East End Main Road, Jayanagar",12.9169178,77.5969932,142,3,High,P3 - Scheduled,6.394,22,0.845,14,"03h, 21h, 22h",3.3
+BTP092 - Bangalore Builders Junction,12.960221,77.5540853,96,3,High,P3 - Scheduled,9.5,4,0.812,16,"19h, 20h, 21h",3.3
+BTP034 - LRDE Junction,12.989134,77.5925278,217,3,High,P3 - Scheduled,4.313,100,0.585,13,"00h, 02h, 04h",3.3
+"BTP101 - Blood Bank Circle, KH Road",12.9622555,77.5959482,410,3,High,P3 - Scheduled,2.793,160,0.271,11,"21h, 22h, 23h",3.2
+"BTP163 - 16th Main Road, BTM Layout",12.9139727,77.6104281,364,3,High,P3 - Scheduled,3.474,145,0.214,12,"05h, 06h, 08h",3.2
+"BTP176 - Rajalakshmi Kalyana Mantapa, JP Nagar",12.9177796,77.577759,196,3,High,P3 - Scheduled,4.38,96,0.408,14,"00h, 06h, 23h",3.2
+BTP192 - Urvashi Theater,12.9574317,77.5862017,625,3,High,P3 - Scheduled,3.712,132,0.062,15,"00h, 03h, 23h",3.1
+"BTP089 - Police Quarters, Sultan Road",12.9631133,77.5666233,87,3,High,P3 - Scheduled,11.891,1,0.874,13,"06h, 19h, 20h",3.1
+"BTP015 - Suguna Hospital, Dr. Rajkumar Road",12.9887243,77.5589516,103,3,High,P3 - Scheduled,5.932,32,0.777,10,"05h, 20h, 23h",3.1
+BTP196 - Sarakki Main Road,12.910955,77.5785017,138,3,High,P3 - Scheduled,6.072,29,0.928,11,"05h, 19h, 22h",3.1
+BTP171 - Indian Express (Balekundri),12.9882655,77.5988082,114,3,High,P3 - Scheduled,5.268,49,0.798,12,"00h, 06h, 08h",3.1
+BTP173 - TMC,12.9821613,77.598791,152,3,High,P3 - Scheduled,5.211,51,0.737,13,"01h, 03h, 04h",3.1
+"BTP179 - 9th Block, 28th Main, Jayanagar",12.9167457,77.5931186,110,3,High,P3 - Scheduled,5.618,39,0.955,12,"07h, 21h, 22h",3.1
+"BTP189 - New Diagonal Road, Jayanagar",12.9278066,77.5809394,602,3,High,P3 - Scheduled,2.966,156,0.061,17,"00h, 01h, 03h",3.1
+BTP030 - Mekhri Circle,13.0107853,77.5835878,87,3,High,P3 - Scheduled,6.241,25,0.54,14,"06h, 21h, 23h",3.0
+BTP184 - Lalbagh West Gate,12.9482884,77.5799505,215,3,High,P3 - Scheduled,3.488,142,0.474,12,"02h, 04h, 21h",3.0
+BTP109 - Dewan Madhava Rao Junction,12.9416768,77.5711628,309,3,High,P3 - Scheduled,3.639,138,0.476,12,"05h, 22h, 23h",3.0
+BTP085 - Briyand Circle,12.9675364,77.5681201,166,3,High,P3 - Scheduled,6.325,23,0.566,15,"00h, 01h, 03h",3.0
+BTP180 - Swagath Poornima Theatre,12.9613233,77.5885017,261,3,High,P3 - Scheduled,4.72,68,0.391,12,"04h, 06h, 20h",3.0
+"BTP168 - MSR Building, JC Road",12.961006,77.5833593,132,3,High,P3 - Scheduled,5.352,46,0.508,14,"01h, 02h, 23h",3.0
+BTP203 - RRMR Junction,12.9680581,77.592322,130,3,High,P3 - Scheduled,5.508,41,0.546,16,"02h, 17h, 22h",3.0
+"BTP093 - Toll Gate, Mysore Road",12.95753,77.5526423,90,3,High,P3 - Scheduled,6.622,18,0.5,14,"02h, 06h, 20h",3.0
+BTP037 - KR Circle,12.9764909,77.5834454,239,3,High,P3 - Scheduled,4.659,73,0.402,13,"01h, 02h, 23h",3.0
+BTP219 - Canara Bank Junction,12.9315333,77.583839,358,3,High,P3 - Scheduled,3.915,121,0.296,14,"00h, 03h, 05h",2.9
+"BTP115 - Sahasra Hospital, Jayanagar",12.9173296,77.5734284,362,3,High,P3 - Scheduled,3.128,152,0.265,15,"07h, 21h, 22h",2.9
+BTP041 - Gopal Gowda Circle,12.9777882,77.5908427,378,3,High,P3 - Scheduled,3.956,118,0.19,13,"00h, 01h, 21h",2.9
+BTP225 - Geetha Junction,12.927851,77.5862265,287,3,High,P3 - Scheduled,3.258,149,0.202,14,"03h, 05h, 07h",2.9
+"BTP099 - Cash Pharmacy, Residency Road",12.9652553,77.6037396,349,3,High,P3 - Scheduled,4.299,101,0.312,15,"00h, 21h, 22h",2.9
+BTP172 - Nanjappa Circle,12.9626174,77.6038815,776,3,High,P3 - Scheduled,2.386,168,0.034,12,"00h, 02h, 23h",2.9
+BTP130 - GD Mara Junction,12.9084405,77.6007424,631,3,High,P3 - Scheduled,2.552,165,0.084,13,"03h, 05h, 06h",2.9
+BTP216 - Yediyur Junction,12.9375127,77.5768847,172,3,High,P3 - Scheduled,5.401,45,0.61,10,"00h, 01h, 23h",2.8
+"BTP191 - 40th Cross, 4th Main, Jayanagar",12.9207467,77.583825,105,3,High,P3 - Scheduled,4.286,103,0.667,11,"20h, 21h, 22h",2.8
+"BTP221 - 15th Cross, 24th Main, JP Nagar",12.9062311,77.589146,116,3,High,P3 - Scheduled,5.474,43,0.603,13,"02h, 04h, 06h",2.8
+BTP079 - Town Hall Junction,12.9638833,77.5847411,162,3,High,P3 - Scheduled,4.877,59,0.543,13,"03h, 05h, 06h",2.8
+BTP052 - CID Carlton House Junction,12.9792684,77.5875748,198,3,High,P3 - Scheduled,4.374,97,0.253,13,"01h, 04h, 23h",2.7
+"BTP094 - Sri Skanda Complex, Mysore Road",12.9558642,77.5462429,112,3,High,P3 - Scheduled,7.326,14,0.446,14,"04h, 19h, 22h",2.7
+BTP047 - Vidhan Soudha Metro Station,12.9796331,77.5925667,200,3,High,P3 - Scheduled,3.91,122,0.235,13,"03h, 05h, 23h",2.7
+BTP105 - Shivasankara Circle,12.9553949,77.5737455,186,3,High,P3 - Scheduled,2.909,157,0.328,11,"02h, 03h, 21h",2.7
+BTP006 - Navarang Bar Junction,12.9906036,77.5571348,47,3,High,P3 - Scheduled,6.585,19,0.851,10,"00h, 02h, 23h",2.6
+"BTP127 - Sagar Hospital, Jayanagar",12.9257117,77.600325,83,3,High,P3 - Scheduled,7.518,8,0.735,12,"04h, 21h, 22h",2.6
+BTP100 - Richmond Circle,12.9659311,77.5978868,304,3,High,P3 - Scheduled,2.531,166,0.099,14,"00h, 22h, 23h",2.6
+BTP158 - Devegowda Petrol Bunk,12.917962,77.5596092,45,3,High,P3 - Scheduled,4.789,67,0.844,12,"05h, 07h, 22h",2.6
+BTP187 - South End Circle,12.9354398,77.581345,56,3,High,P3 - Scheduled,4.0,113,0.607,14,"00h, 03h, 11h",2.5
+BTP103 - Shanti Nagar TTMC,12.9545156,77.589349,144,3,High,P3 - Scheduled,4.174,105,0.368,11,"00h, 04h, 22h",2.5
+BTP106 - VV Puram College,12.9520991,77.5768027,159,3,High,P3 - Scheduled,4.123,109,0.415,13,"06h, 08h, 23h",2.5
+"BTP188 - 27th Cross, 4th Main, Jayanagar",12.9294764,77.580665,294,2,Mid,P4 - Monitor,2.599,164,0.146,10,"00h, 01h, 23h",2.4
+BTP220 - Puttanna Junction,12.9285642,77.5848229,294,2,Mid,P4 - Monitor,3.81,127,0.156,12,"05h, 07h, 21h",2.4
+BTP156 - Kamakya Junction,12.9227573,77.5566265,13,2,Mid,P4 - Monitor,7.385,12,0.846,7,"00h, 04h, 22h",2.4
+BTP213 - Royan Circle,12.9603511,77.5682786,21,2,Mid,P4 - Monitor,10.286,3,0.905,8,"01h, 02h, 19h",2.4
+"BTP198 - 9th Cross, 8th Main, JP Nagar",12.9103037,77.5927161,14,2,Mid,P4 - Monitor,4.714,70,0.786,8,"00h, 05h, 21h",2.4
+BTP155 - Katriguppe Junction,12.926546,77.5507083,339,2,Mid,P4 - Monitor,2.872,158,0.147,12,"04h, 05h, 06h",2.4
+BTP077 - Halasuru Gate Junction,12.9664503,77.5871268,30,2,Mid,P4 - Monitor,5.1,52,0.767,9,"01h, 02h, 05h",2.4
+BTP134 - Mico Bande,12.9447284,77.6026989,49,2,Mid,P4 - Monitor,6.398,21,0.673,12,"01h, 05h, 06h",2.3
+"BTP025 - Puttamma Choultry, Nagarbhavi",12.9796292,77.5389139,27,2,Mid,P4 - Monitor,4.148,107,0.519,10,"00h, 04h, 22h",2.3
+BTP053 - Three Let Junction,12.9839662,77.5798717,51,2,Mid,P4 - Monitor,6.265,24,0.608,13,"00h, 04h, 05h",2.3
+"BTP178 - 18th Main, Marenahalli",12.9169131,77.5895304,7,2,Mid,P4 - Monitor,7.429,10,1.0,5,"02h, 03h, 04h",2.2
+BTP222 - Delmia Circle,12.9061911,77.5932217,98,2,Mid,P4 - Monitor,4.454,88,0.276,13,"00h, 21h, 23h",2.2
+"BTP190 - 36th Cross, 4th Main, Jayanagar",12.923283226812506,77.58356295526028,145,2,Mid,P4 - Monitor,2.669,163,0.228,11,"00h, 04h, 23h",2.2
+"BTP102 - BMTC Junction, KH Road",12.9566534,77.5922887,175,2,Mid,P4 - Monitor,3.84,125,0.314,12,"03h, 04h, 06h",2.2
+BTP142 - Lower Agram Road Junction,12.9615314,77.6158594,33,2,Mid,P4 - Monitor,8.303,5,1.0,4,"07h, 08h, 21h",2.2
+BTP154 - Itmadu Junction,12.9316982,77.54477,12,2,Mid,P4 - Monitor,7.917,7,0.917,5,"05h, 06h, 21h",2.2
+BTP157 - Kadirenahalli Cross,12.9134114,77.5660899,16,2,Mid,P4 - Monitor,5.5,42,0.688,9,"00h, 04h, 05h",2.1
+BTP132 - Anepalya Junction,12.9526397,77.6052907,158,2,Mid,P4 - Monitor,3.968,116,0.184,14,"07h, 22h, 23h",2.1
+"BTP164 - 29th Main Road, BTM Layout",12.9150518,77.6159006,42,2,Mid,P4 - Monitor,3.476,144,0.667,7,"05h, 06h, 22h",2.1
+"BTP161 - 15th Cross, 35th Main, JP Nagar",12.9062931,77.5758698,23,2,Mid,P4 - Monitor,4.522,82,0.565,9,"01h, 04h, 06h",2.1
+BTP121 - KH Circle,12.9523367,77.5906716,107,2,Mid,P4 - Monitor,4.0,113,0.187,14,"01h, 04h, 23h",2.1
+"BTP159 - JP Nagar Metro, ORR",12.9065058,77.5735092,101,2,Mid,P4 - Monitor,4.173,106,0.158,14,"06h, 21h, 22h",2.1
+"BTP145 - Sri Hatti Maramma Circle, Domluru",12.9613956,77.6351798,175,2,Mid,P4 - Monitor,3.697,135,0.131,15,"02h, 21h, 22h",2.1
+BTP133 - Adugodi Junction,12.9414252,77.608557,73,2,Mid,P4 - Monitor,5.527,40,0.425,13,"01h, 04h, 22h",2.0
+BTP035 - Basaweshwara Circle (LH) Junction,12.9853304,77.5883032,36,2,Mid,P4 - Monitor,4.514,84,0.361,13,"01h, 02h, 03h",2.0
+BTP217 - Baleyele Junction,12.9580173,77.569682,85,2,Mid,P4 - Monitor,3.306,148,0.188,12,"01h, 03h, 04h",1.9
+"BTP110 - Bharathi Nursing Home, Basavanagudi",12.9375425,77.5702391,7,2,Mid,P4 - Monitor,4.429,93,0.571,4,"05h, 06h, 22h",1.9
+BTP138 - Sarjapur Road Check Post,12.9262973,77.6155679,75,2,Mid,P4 - Monitor,4.6,76,0.28,15,"02h, 07h, 08h",1.9
+BTP181 - Bileka Halli Junction,12.9021155,77.6010244,8,2,Mid,P4 - Monitor,4.625,75,0.625,5,"00h, 04h, 06h",1.9
+BTP146 - Domlur Water Tank,12.9608181,77.6399474,146,2,Mid,P4 - Monitor,4.685,71,0.075,13,"02h, 03h, 06h",1.9
+"BTP113 - 27th Cross, Pai Vista, KR Road",12.9166205,77.5726804,128,2,Mid,P4 - Monitor,3.102,154,0.195,12,"00h, 22h, 23h",1.9
+BTP064 - Devanga Hostel Junction,12.9628447,77.5899358,104,2,Mid,P4 - Monitor,4.894,58,0.096,11,"04h, 05h, 06h",1.9
+BTP122 - Siddapura Junction,12.9500042,77.5966507,146,2,Mid,P4 - Monitor,3.877,123,0.158,13,"02h, 21h, 23h",1.9
+BTP166 - Coffee Board Junction,12.9854242,77.5939738,121,2,Mid,P4 - Monitor,3.926,119,0.116,13,"00h, 01h, 03h",1.9
+BTP193 - Vasavi Circle,12.9514214,77.5768155,113,2,Mid,P4 - Monitor,3.642,137,0.15,11,"07h, 08h, 22h",1.9
+BTP185 - RV Teachers College,12.9426369,77.5799843,57,2,Mid,P4 - Monitor,4.439,91,0.333,11,"04h, 05h, 08h",1.7
+"BTP114 - KR Road Junction, Near JSS",12.9236812,77.576313,64,2,Mid,P4 - Monitor,4.125,108,0.219,11,"05h, 08h, 21h",1.7
+BTP128 - Gorappanapalya Junction,12.9188001,77.6002423,55,2,Mid,P4 - Monitor,4.718,69,0.236,12,"00h, 05h, 20h",1.7
+"BTP200 - 15th Cross, 33rd Main, JP Nagar",12.9063401,77.5806259,28,2,Mid,P4 - Monitor,4.446,90,0.286,11,"04h, 06h, 20h",1.7
+BTP143 - ASC Junction,12.9696346,77.6199083,24,2,Mid,P4 - Monitor,10.771,2,0.292,8,"01h, 02h, 22h",1.5
+BTP107 - National College Junction,12.9484686,77.5736217,73,1,Low,P4 - Monitor,2.767,162,0.123,11,"00h, 01h, 02h",1.4
+BTP141 - Palmgroove Junction,12.9705457,77.6148173,50,1,Low,P4 - Monitor,4.56,80,0.08,11,"00h, 01h, 03h",1.4
+BTP212 - Minto Junction,12.9605382,77.5716532,78,1,Low,P4 - Monitor,4.474,87,0.167,13,"03h, 04h, 21h",1.4
+BTP036 - Police Thimmaiah Circle (GPO),12.9820991,77.593972,83,1,Low,P4 - Monitor,4.59,77,0.133,13,"06h, 08h, 21h",1.4
+"BTP112 - 14th Cross, KR Road",12.9296033,77.5728117,10,1,Low,P4 - Monitor,3.7,134,0.2,3,"00h, 04h",1.3
+BTP144 - Commando Hospital Junction,12.9698936,77.6264809,6,1,Low,P4 - Monitor,3.167,151,0.167,2,04h,1.0
