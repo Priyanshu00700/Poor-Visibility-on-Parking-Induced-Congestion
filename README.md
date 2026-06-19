@@ -1,4 +1,4 @@
-# AI-Driven Parking Intelligence System
+# Parking Congestion Intelligence: From Violation Logs to Targeted Enforcement
 ### Gridlock Hackathon 2.0 — Phase 2 Prototype Submission
 
 ---
